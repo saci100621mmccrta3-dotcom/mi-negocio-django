@@ -138,8 +138,8 @@ ALLOWED_HOSTS = [
 import os
 
 STATIC_URL = '/static/'
-STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
-STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+STATICFILES_DIRS = [BASE_DIR / 'static']  # Donde guardas tu CSS en desarrollo
+STATIC_ROOT = BASE_DIR / 'staticfiles'    # Donde Render los recopila
 
 
 STATIC_ROOT = BASE_DIR / 'staticfiles'
